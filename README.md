@@ -7,7 +7,7 @@ The Active Directory environment was disorganized. Users got added manually, ran
 ## Solution Overview
 I created a new Active Directory domain for the organization. I designed a simple OU structure to organize users, computers, and security groups. I created security groups for departments such as Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model, with permissions assigned directly to groups rather than nested groups. User provisioning was secured by removing users from incorrect OUs & security groups and then moving them to their correct places.
 ## Video Walkthrough
-https://www.loom.com/share/cf31c2939ef24ef980af01be2e1b0437
+https://www.loom.com/share/2e39f339051f40728cd7c695179af7ab
 ## Tools Used
 * Windows Server
 * Active Directory Domain Services
