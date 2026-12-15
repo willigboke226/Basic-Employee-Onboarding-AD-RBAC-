@@ -3,11 +3,9 @@ Active Directory infrastructure rebuild for a fictional company called “Norths
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
-
+The Active Directory environment was disorganized. Users got added manually, randomly, with zero structure. Access was inconsistent, some people had more permissions than they should have, some had less than they needed. Departments weren't properly organized. If someone left the company, the MSP sometimes would forget to disable their account for months. If a new hire needed access, it would take days because nobody knows the process. 
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
-
+I created a new Active Directory domain for the organization. I designed a simple OU structure to organize users, computers, and security groups. I created security groups for departments such as Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model, with permissions assigned directly to groups rather than nested groups. User provisioning was secured by removing users from incorrect OUs & security groups and then moving them to their correct places.
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
@@ -28,5 +26,8 @@ Active Directory infrastructure rebuild for a fictional company called “Norths
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Designed department-based OU structure (Finance, HR, IT, Operations)
+* Implemented RBAC with security groups mapped to each department
+* Provisioned 15 user accounts with consistent naming conventions and attribute standards
+* Diagnosed and resolved a multi-cause access issue (wrong OU + missing group membership)
+* Documented full incident resolution with root cause analysis
